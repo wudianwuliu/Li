@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>李佳强 · 数据开发工程师 | 个人主页</title>
+  <meta name="description" content="李佳强 — 大数据管理与应用专业本科生，专注数据全链路：离线数仓、实时链路、ETL 调度与数据可视化。">
+  <meta name="theme-color" content="#060a12">
+  <meta property="og:title" content="李佳强 · 数据开发工程师">
+  <meta property="og:description" content="大数据管理与应用专业本科生，专注数据全链路：离线数仓、实时链路、ETL 调度与数据可视化。">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#about">跳到主要内容</a>
+
+  <noscript>
+    <style>
+      .reveal { opacity: 1 !important; transform: none !important; }
+    </style>
+  </noscript>
+
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="主导航">
+      <a class="brand" href="#home" aria-label="李佳强 · 回到首页">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <defs>
+            <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#22d3ee"></stop>
+              <stop offset="1" stop-color="#8b5cf6"></stop>
+            </linearGradient>
+          </defs>
+          <rect width="64" height="64" rx="16" fill="url(#brandGrad)"></rect>
+          <text x="32" y="45" text-anchor="middle" font-size="36" font-weight="700" fill="#06121c" font-family="PingFang SC, Microsoft YaHei, sans-serif">李</text>
+        </svg>
+        <span class="brand-name">李佳强<span class="brand-dot">.</span></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="打开导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a class="active" href="#home">首页</a></li>
+        <li><a href="#about">关于我</a></li>
+        <li><a href="#skills">技能</a></li>
+        <li><a href="#projects">项目</a></li>
+        <li><a href="#contact">联系</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ 首页 ============ -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow reveal"><span class="status-dot" aria-hidden="true"></span>Open to Work · 数据开发方向</p>
+          <p class="name-en reveal" style="--d: .05s">Li Jiaqiang</p>
+          <h1 class="reveal" style="--d: .08s">李佳强</h1>
+          <p class="role-line reveal" style="--d: .14s">
+            <span class="role-prefix">我是一名</span>
+            <span class="role-text" id="typewriter">数据开发工程师</span><span class="caret" aria-hidden="true"></span>
+          </p>
+          <p class="hero-desc reveal" style="--d: .2s">
+            大数据管理与应用专业本科生，专注数据全链路：从数据同步、分层数仓建模到指标开发、调度与质量校验，熟悉离线与实时两条链路，喜欢把复杂流程拆成可调度、可监控、可复用的工程。
+          </p>
+          <div class="hero-actions reveal" style="--d: .26s">
+            <a class="btn btn-primary" href="#projects">
+              查看项目
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 4v14m0 0 6-6m-6 6-6-6"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="#contact">
+              联系我
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5h16a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1h-7l-3 3v-3H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Z"/></svg>
+            </a>
+          </div>
+          <ul class="hero-meta reveal" style="--d: .32s">
+            <li>
+              <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 21s-6-5.4-6-10a6 6 0 1 1 12 0c0 4.6-6 10-6 10Z"/><circle cx="12" cy="11" r="2.2"/></svg>
+              湖北工业大学工程技术学院 · 大数据管理与应用
+            </li>
+            <li>
+              <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="8" r="3.2"/><path d="M5 19.5c0-3.4 3.1-6.2 7-6.2s7 2.8 7 6.2"/></svg>
+              2027 届 · 求职方向：数据开发 / 大数据开发
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-card reveal" style="--d: .18s">
+          <div class="terminal">
+            <div class="term-head">
+              <span class="term-dot red" aria-hidden="true"></span>
+              <span class="term-dot yellow" aria-hidden="true"></span>
+              <span class="term-dot green" aria-hidden="true"></span>
+              <span class="term-title">ljq@dev: ~</span>
+            </div>
+            <pre class="term-body"><code><span class="prompt">ljq@dev</span>:<span class="path">~</span>$ <span class="cmd">whoami</span>
+李佳强 · 大数据管理与应用 · 2027 届<span class="cursor" aria-hidden="true"></span>
+<span class="prompt">ljq@dev</span>:<span class="path">~</span>$ <span class="cmd">cat</span> ~/profile.json
+{
+  <span class="key">"school"</span>: <span class="str">"湖北工业大学工程技术学院"</span>,
+  <span class="key">"major"</span>: <span class="str">"大数据管理与应用"</span>,
+  <span class="key">"stack"</span>: [<span class="str">"Python"</span>, <span class="str">"SQL"</span>, <span class="str">"Hive"</span>, <span class="str">"Spark"</span>, <span class="str">"Kafka"</span>],
+  <span class="key">"projects"</span>: [<span class="str">"离线数仓 ETL"</span>, <span class="str">"实时行为分析"</span>, <span class="str">"OpsPulse 监控"</span>],
+  <span class="key">"target"</span>: <span class="str">"数据开发 / 大数据开发"</span>,
+  <span class="key">"status"</span>: <span class="str">"open_to_work"</span>
+}
+<span class="prompt">ljq@dev</span>:<span class="path">~</span>$ <span class="cmd">echo</span> $MOTTO
+把数据变成可信赖的决策依据。<span class="cursor" aria-hidden="true"></span></code></pre>
+          </div>
+        </div>
+      </div>
+
+      <div class="container hero-stats stagger">
+        <div class="stat reveal">
+          <span class="stat-value">2</span>
+          <span class="stat-label">条完整数仓链路 · 离线 + 实时</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat-value">4</span>
+          <span class="stat-label">段项目实践 · 从采集到看板</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat-value">6000万+</span>
+          <span class="stat-label">行数据接入与建模</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat-value">99.5%</span>
+          <span class="stat-label">调度任务成功率</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 关于我 ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-label">01 · About</p>
+          <h2>关于我</h2>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p>我是李佳强，<span class="mark">湖北工业大学工程技术学院</span>大数据管理与应用专业本科生，2027 届。专业排名前 20%，核心课程平均分 88 分，曾牵头 4 人小组完成课程设计并获评优秀。比起背概念，我更习惯用项目把知识跑通——从数据接入到报表产出，每一层都亲手搭过。</p>
+            <p>我主攻数据开发方向：<span class="mark">离线数仓</span>（Hive ODS/DWD/DWS/ADS、拉链表、DataX 同步、DolphinScheduler 调度）与<span class="mark">实时链路</span>（Flume/Kafka → Hive → Spark SQL）都有完整实践；Python 数据分析、SQL 指标开发与 ECharts 可视化也是我的日常工具。</p>
+            <p>比起「做过」，我更在意「做稳」：加盐解决数据倾斜、水位线避免重复漏数、质量校验拦截脏数据——这些细节才让一条数据链路真正可以托付。</p>
+          </div>
+
+          <aside class="edu-card reveal">
+            <h3>
+              教育背景
+              <span class="chip-year">2023 – 2027</span>
+            </h3>
+            <p class="edu-school"><strong>湖北工业大学工程技术学院</strong> · 本科</p>
+            <p class="edu-major">大数据管理与应用（2023.09 – 2027.06）</p>
+            <div class="edu-divider"></div>
+            <p class="edu-label">主修课程</p>
+            <div class="chips">
+              <span class="chip">数据仓库与数据挖掘</span>
+              <span class="chip">数据库原理（MySQL）</span>
+              <span class="chip">Hadoop 与 Spark</span>
+              <span class="chip">Python 数据分析与可视化</span>
+              <span class="chip">Linux 操作系统</span>
+            </div>
+            <p class="edu-note"><span class="hi">专业排名前 20%</span> · 核心课程均分 88 · 课程设计获评优秀</p>
+          </aside>
+        </div>
+
+        <div class="advantage-grid stagger">
+          <article class="adv reveal">
+            <div class="adv-head">
+              <span class="adv-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="12" cy="5.5" rx="7" ry="2.8"/><path d="M5 5.5v6.5c0 1.55 3.13 2.8 7 2.8s7-1.25 7-2.8V5.5"/><path d="M5 12v6.5c0 1.55 3.13 2.8 7 2.8s7-1.25 7-2.8V12"/></svg>
+              </span>
+              <h3>数据全链路</h3>
+            </div>
+            <p>完整实践「同步 → 建模 → 指标 → 调度 → 质量校验」链路，离线与实时都能独立交付；从任务编排、失败重试到指定区间补数，都是亲手处理过的事。</p>
+          </article>
+          <article class="adv reveal">
+            <div class="adv-head">
+              <span class="adv-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="4" width="16" height="7" rx="2"/><rect x="4" y="13" width="16" height="7" rx="2"/><path d="M8 7.5h.01M8 16.5h.01"/></svg>
+              </span>
+              <h3>工程落地</h3>
+            </div>
+            <p>能把 ETL 任务与自研平台部署到 Linux 长期稳定运行（Crontab / DolphinScheduler / systemd），具备 Docker 基础，习惯用日志和监控说话，让系统自己把活干完。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 技能 ============ -->
+    <section class="section" id="skills">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-label">02 · Skills</p>
+          <h2>技能栈</h2>
+        </header>
+
+        <div class="skills-grid stagger">
+          <article class="skill-card reveal">
+            <div class="skill-top">
+              <span class="skill-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m8 9-4 3 4 3"/><path d="m16 9 4 3-4 3"/><path d="m13 6-2 12"/></svg>
+              </span>
+              <div>
+                <h3>编程语言</h3>
+                <p class="skill-sub">Daily Drivers</p>
+              </div>
+            </div>
+            <p class="skill-desc">用 Python 做数据清洗、分析与可视化，用 SQL 完成多表关联与窗口函数级别的指标计算。</p>
+            <div class="chips">
+              <span class="chip">Python</span>
+              <span class="chip">Pandas</span>
+              <span class="chip">NumPy</span>
+              <span class="chip">Matplotlib</span>
+              <span class="chip">SQL · 窗口函数</span>
+              <span class="chip">Scala 基础</span>
+              <span class="chip">Java 基础</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-top">
+              <span class="skill-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><ellipse cx="12" cy="5.5" rx="7" ry="2.8"/><path d="M5 5.5v6.5c0 1.55 3.13 2.8 7 2.8s7-1.25 7-2.8V5.5"/><path d="M5 12v6.5c0 1.55 3.13 2.8 7 2.8s7-1.25 7-2.8V12"/></svg>
+              </span>
+              <div>
+                <h3>大数据</h3>
+                <p class="skill-sub">Compute &amp; Storage</p>
+              </div>
+            </div>
+            <p class="skill-desc">熟悉 Hadoop 生态与 Spark 离线计算，了解 Flink 实时处理，能独立完成指标开发与任务调优。</p>
+            <div class="chips">
+              <span class="chip">Hadoop</span>
+              <span class="chip">HDFS</span>
+              <span class="chip">MapReduce</span>
+              <span class="chip">Hive</span>
+              <span class="chip">Spark</span>
+              <span class="chip">Spark SQL</span>
+              <span class="chip">Flink 基础</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-top">
+              <span class="skill-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="6" cy="6" r="2.2"/><circle cx="18" cy="7" r="2.2"/><circle cx="12" cy="17" r="2.2"/><path d="M8 7.2 10.2 15M16.2 9 13.4 15.2"/></svg>
+              </span>
+              <div>
+                <h3>数仓与 ETL</h3>
+                <p class="skill-sub">Modeling &amp; Pipeline</p>
+              </div>
+            </div>
+            <p class="skill-desc">分层数仓建模、增量抽取与调度编排，让数据链路稳定、可复用、可回溯。</p>
+            <div class="chips">
+              <span class="chip">ODS → DWD → DWS → ADS</span>
+              <span class="chip">拉链表 SCD2</span>
+              <span class="chip">DataX</span>
+              <span class="chip">Sqoop</span>
+              <span class="chip">DolphinScheduler</span>
+              <span class="chip">分区表</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-top">
+              <span class="skill-ico" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="4" width="16" height="7" rx="2"/><rect x="4" y="13" width="16" height="7" rx="2"/><path d="M8 7.5h.01M8 16.5h.01"/></svg>
+              </span>
+              <div>
+                <h3>工程化</h3>
+                <p class="skill-sub">Deploy &amp; Operate</p>
+              </div>
+            </div>
+            <p class="skill-desc">Linux 环境下的部署、调度与排障，习惯把重复任务交给系统自动运行。</p>
+            <div class="chips">
+              <span class="chip">Linux</span>
+              <span class="chip">Shell</span>
+              <span class="chip">Crontab</span>
+              <span class="chip">systemd</span>
+              <span class="chip">Docker 基础</span>
+              <span class="chip">日志排查</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 项目 ============ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-label">03 · Projects</p>
+          <h2>项目经历</h2>
+        </header>
+
+        <div class="projects-grid stagger">
+          <article class="project-card reveal">
+            <div class="p-top">
+              <span class="p-period">2026.07 – 2026.09</span>
+              <span class="p-badge">数仓 / ETL</span>
+            </div>
+            <h3>电商离线数仓 ETL 调度平台</h3>
+            <div class="p-stack">
+              <span>Hive</span><span>Spark SQL</span><span>DataX</span><span>DolphinScheduler</span><span>MySQL</span><span>Linux</span>
+            </div>
+            <ul class="p-points">
+              <li>基于 DataX + Hive 落地 <b>ODS → DWD → DWS → ADS</b> 四层离线数仓，接入 8 张业务表，全量 + 按更新时间戳增量抽取并维护水位线，避免重复与漏数，日均增量约 200 万行。</li>
+              <li>DWD 层完成清洗去重与拉链表（SCD Type 2）加工；用 Spark SQL 开发 GMV、复购率、品类 TOP N 等 10 个 ADS 指标并回写 MySQL 供报表使用。</li>
+              <li>大表 Join 倾斜做加盐 + 两阶段聚合，单任务 <b>46 分钟 → 12 分钟</b>；配合小文件合并与分区裁剪，日调度总时长 2.5 小时 → 40 分钟。</li>
+            </ul>
+            <div class="p-metrics">
+              <span class="metric"><b>6000万+</b>行累计接入</span>
+              <span class="metric"><b>46→12</b>分钟单任务</span>
+              <span class="metric"><b>92%→99.5%</b>任务成功率</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="p-top">
+              <span class="p-period">2025.11 – 2026.01</span>
+              <span class="p-badge violet">实时链路</span>
+            </div>
+            <h3>实时用户行为分析平台</h3>
+            <div class="p-stack">
+              <span>Flume</span><span>Kafka</span><span>Hive</span><span>Spark SQL</span><span>MySQL</span><span>ECharts</span>
+            </div>
+            <ul class="p-points">
+              <li>用 Flume + Kafka 搭建日志采集链路（按行为类型分 3 个 Topic、Kafka 3 分区，吞吐提升约 2 倍），日均稳定接入约 30 万条行为日志。</li>
+              <li>基于 Hive 搭建 ODS → DWD → DWS 分层数仓，用 Spark SQL 计算 DAU/MAU、次日与 7 日留存、转化漏斗等指标，T+1 统计从 4 小时压缩到 20 分钟内产出。</li>
+              <li>Python 将指标结果写入 MySQL，基于 ECharts 搭建用户分群与转化漏斗看板；Shell + Crontab 实现调度与日志轮转，连续运行 2 个月无人工干预。</li>
+            </ul>
+            <div class="p-metrics">
+              <span class="metric"><b>30万条</b>日志 / 日</span>
+              <span class="metric"><b>4h→20min</b>T+1 统计</span>
+              <span class="metric"><b>2 个月</b>无人值守稳定运行</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="p-top">
+              <span class="p-period">2026.03 – 2026.04</span>
+              <span class="p-badge green">数据分析</span>
+            </div>
+            <h3>电商用户行为数据分析与可视化</h3>
+            <div class="p-stack">
+              <span>Python</span><span>Pandas</span><span>SQL</span><span>Matplotlib</span><span>Seaborn</span>
+            </div>
+            <ul class="p-points">
+              <li>处理 50 万条点击流数据：Pandas 完成缺失值填充、时间戳解析与 IQR 异常值识别，清洗后有效数据 47.6 万条（有效率 95.2%）。</li>
+              <li>用分块读取 + 向量化把处理耗时从 3 分钟降到 40 秒；多表关联 SQL 计算 PV/UV、加购率、支付转化率与留存率，产出 5 条业务结论与 6 张图表并配置 Crontab 自动生成日报。</li>
+            </ul>
+            <div class="p-metrics">
+              <span class="metric"><b>95.2%</b>数据有效率</span>
+              <span class="metric"><b>3min→40s</b>处理耗时</span>
+              <span class="metric"><b>5 条</b>结论 · 6 张图表</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="p-top">
+              <span class="p-period">2026.06 – 2026.07</span>
+              <span class="p-badge amber">自研平台</span>
+            </div>
+            <h3>OpsPulse 全栈监控告警平台</h3>
+            <div class="p-stack">
+              <span>Python</span><span>Flask</span><span>APScheduler</span><span>ECharts</span>
+            </div>
+            <ul class="p-points">
+              <li>支持 HTTP/TCP/ICMP 探测与 CPU、内存、磁盘采集，可配置三级告警规则并做告警去重，重复通知降低约 90%。</li>
+              <li>支持邮件 / Webhook / 钉钉多通道通知，并将 ETL 任务的运行监控与失败告警接入，让数仓任务「跑挂了自己会喊」。</li>
+            </ul>
+            <div class="p-metrics">
+              <span class="metric"><b>−90%</b>重复通知</span>
+              <span class="metric"><b>三级</b>告警规则</span>
+              <span class="metric"><b>多通道</b>邮件 / Webhook / 钉钉</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 联系 ============ -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <span class="badge-status"><span class="status-dot" aria-hidden="true"></span>Open to Work · 可随时联系</span>
+          <h2>一起聊聊数据？</h2>
+          <p class="contact-desc">如果你在寻找一名能独立上手数据全链路的开发工程师，或者对我的项目感兴趣，欢迎随时联系我。</p>
+          <div class="mail-row">
+            <a class="mail" href="mailto:2160290733@qq.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              2160290733@qq.com
+            </a>
+            <button class="btn btn-primary btn-sm" id="copy-email" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              复制邮箱
+            </button>
+          </div>
+          <ul class="contact-meta">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              求职意向：数据开发工程师 / 大数据开发工程师
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              期望城市：全国
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>
+              2027 届本科 · 可随时沟通
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> 李佳强 · 用数据与代码构建</p>
+      <p class="mono">data-driven · long-termism</p>
+    </div>
+  </footer>
+
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="回到顶部">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 20V4m0 0 6 6m-6-6-6 6"/></svg>
+  </button>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
